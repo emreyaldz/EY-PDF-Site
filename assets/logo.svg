@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Önizlemenin y aşağıya çevrilmiş geometrisi; kesik köşe ve tek kaydırılmış gölge. -->
+  <defs>
+    <path id="page" d="M56 248H200C208.836556 248 216 240.836556 216 232V66L160 8H56C47.163444 8 40 15.163444 40 24V232C40 240.836556 47.163444 248 56 248Z"/>
+  </defs>
+  <use href="#page" transform="translate(3 4)" fill="#000" opacity="0.18"/>
+  <use href="#page" fill="#fff" stroke="rgb(70%, 73%, 78%)" stroke-width="4"/>
+  <path d="M82 138H138C144.627417 138 150 132.627417 150 126V52C150 45.372583 144.627417 40 138 40H82C75.372583 40 70 45.372583 70 52V126C70 132.627417 75.372583 138 82 138Z"
+    transform="matrix(0.966 -0.259 0.259 0.966 -20.304 32.704)" fill="#cf222e"/>
+  <path d="M112 148H168C174.627417 148 180 142.627417 180 136V62C180 55.372583 174.627417 50 168 50H112C105.372583 50 100 55.372583 100 62V136C100 142.627417 105.372583 148 112 148Z" fill="#1f5fd1"/>
+  <text x="119.25634765625" y="89.9033203125" font-family="Segoe UI, Arial" font-size="34" font-weight="700" font-kerning="none" fill="#fff">EY</text>
+  <rect x="116" y="109" width="48" height="7" fill="#fff"/>
+  <rect x="116" y="124" width="36" height="7" fill="#fff"/>
+  <path d="M32 226H184C190.627417 226 196 220.627417 196 214V174C196 167.372583 190.627417 162 184 162H32C25.372583 162 20 167.372583 20 174V214C20 220.627417 25.372583 226 32 226Z" fill="#cf222e"/>
+  <text x="62.00390625" y="210.8046875" font-family="Segoe UI, Arial" font-size="48" font-weight="700" font-kerning="none" fill="#fff">PDF</text>
+</svg>
